@@ -1305,9 +1305,9 @@ ChoreoGraph.plugin({
             let part = parseFloat(trigger.split(":")[0]);
             let type = trigger.split(":")[1];
             let rawData = trigger.split(":")[2].split(",");
-            let evaluate = false;
             let data = [];
             for (let value of rawData) {
+              let evaluate = false;
               let valueType = value[0];
               let valueData = value.slice(1);
               if (valueType==="s") {
